@@ -1,0 +1,13 @@
+# A PACKAGE is described by Cargo.toml. It may contain:
+#   - at most ONE library crate (src/lib.rs)
+#   - any number of binary crates (src/main.rs and src/bin/*.rs)
+#   - at least one crate of either kind
+[package]
+name = "restaurant"
+version = "0.1.0"
+edition = "2021"
+default-run = "restaurant"   # what plain `cargo run` starts
+
+# External packages are listed here (crates.io).
+[dependencies]
+rand = "0.8.5"

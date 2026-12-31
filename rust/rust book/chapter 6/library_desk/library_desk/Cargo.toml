@@ -1,0 +1,7 @@
+[package]
+name = "library_desk"
+version = "0.1.0"
+edition = "2024" # needs Rust 1.85 or newer
+
+[dependencies]
+# None: everything in chapter 6 is in the language or the standard library.

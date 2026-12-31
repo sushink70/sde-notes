@@ -1,0 +1,13 @@
+[package]
+name = "library_errors"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[dependencies]
+# None: the standard library covers everything in Chapter 9.
+
+# [9.1] WHY: unwinding (the default) cleans up each stack frame. Aborting skips
+# that work and leaves cleanup to the OS, which makes a smaller release binary.
+[profile.release]
+panic = "abort"

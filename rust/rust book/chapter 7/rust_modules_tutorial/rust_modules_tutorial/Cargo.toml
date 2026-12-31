@@ -1,0 +1,11 @@
+# 7.1 A PACKAGE is described by Cargo.toml. It may hold at most one
+# library crate, any number of binary crates, and at least one crate.
+[package]
+name = "rust_modules_tutorial"
+version = "0.1.0"
+edition = "2021"
+default-run = "rust_modules_tutorial" # so plain `cargo run` works
+
+[dependencies]
+# 7.4 An EXTERNAL package from crates.io
+rand = "0.8"
