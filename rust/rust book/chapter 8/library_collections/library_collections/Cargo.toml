@@ -1,0 +1,8 @@
+[package]
+name = "library_collections"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[dependencies]
+# None: all of Chapter 8 is covered by the standard library.
